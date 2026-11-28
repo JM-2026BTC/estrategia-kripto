@@ -1,31 +1,29 @@
 {
-  "last_update": "2026-11-28T06:52:27.351654+00:00",
+  "last_update": "2026-11-28T16:00:43.144663+00:00",
   "data": {
     "BTCUSDT": {
-      "precio_actual": 59796.3,
+      "precio_actual": 59496.9,
       "long_zones": [
         {
-          "precio": 58993.07,
-          "peso": 4950.91,
+          "precio": 58967.16,
+          "peso": 3689.5,
           "apalancamientos": [
-            15,
-            20
+            15
           ],
-          "distancia_pct": -1.34
+          "distancia_pct": -0.89
         },
         {
-          "precio": 57848.95,
-          "peso": 11761.4,
+          "precio": 57832.43,
+          "peso": 10499.99,
           "apalancamientos": [
             12,
-            15,
             30
           ],
-          "distancia_pct": -3.26
+          "distancia_pct": -2.8
         },
         {
-          "precio": 54550.45,
-          "peso": 114051.57,
+          "precio": 54506.52,
+          "peso": 111528.75,
           "apalancamientos": [
             10,
             12,
@@ -33,13 +31,13 @@
             20,
             30
           ],
-          "distancia_pct": -8.77
+          "distancia_pct": -8.39
         }
       ],
       "short_zones": [
         {
-          "precio": 62113.68,
-          "peso": 125812.97,
+          "precio": 62035.16,
+          "peso": 122028.74,
           "apalancamientos": [
             10,
             12,
@@ -47,25 +45,23 @@
             20,
             30
           ],
-          "distancia_pct": 3.88
+          "distancia_pct": 4.27
         },
         {
-          "precio": 66806.28,
-          "peso": 4950.91,
+          "precio": 66829.44,
+          "peso": 3689.5,
           "apalancamientos": [
-            12,
             15
           ],
-          "distancia_pct": 11.72
+          "distancia_pct": 12.32
         },
         {
-          "precio": 67831.82,
-          "peso": 4950.91,
+          "precio": 67867.27,
+          "peso": 3689.5,
           "apalancamientos": [
-            10,
             12
           ],
-          "distancia_pct": 13.44
+          "distancia_pct": 14.07
         },
         {
           "precio": 68873.64,
@@ -73,60 +69,73 @@
           "apalancamientos": [
             10
           ],
-          "distancia_pct": 15.18
+          "distancia_pct": 15.76
         }
       ]
     },
     "HYPEUSDT": {
-      "precio_actual": 63.73,
+      "precio_actual": 62.665,
       "long_zones": [
         {
-          "precio": 63.1673,
-          "peso": 326510.4266,
-          "apalancamientos": [
-            15,
-            20
-          ],
-          "distancia_pct": -0.88
-        },
-        {
-          "precio": 62.0312,
-          "peso": 326510.4266,
+          "precio": 62.0655,
+          "peso": 210663.1784,
           "apalancamientos": [
             12,
             15
           ],
-          "distancia_pct": -2.67
+          "distancia_pct": -0.96
         },
         {
-          "precio": 60.9433,
-          "peso": 326510.4266,
+          "precio": 60.9824,
+          "peso": 210663.1784,
           "apalancamientos": [
             10,
             12
           ],
-          "distancia_pct": -4.37
+          "distancia_pct": -2.69
         },
         {
-          "precio": 59.8902,
-          "peso": 324266.516,
+          "precio": 59.9486,
+          "peso": 208419.2678,
           "apalancamientos": [
             10,
             30
           ],
-          "distancia_pct": -6.03
+          "distancia_pct": -4.33
         },
         {
-          "precio": 58.9816,
+          "precio": 58.9793,
           "peso": 218542.1825,
           "apalancamientos": [
             20,
             30
           ],
-          "distancia_pct": -7.45
+          "distancia_pct": -5.88
+        },
+        {
+          "precio": 57.9665,
+          "peso": 273752.9401,
+          "apalancamientos": [
+            15,
+            20,
+            30
+          ],
+          "distancia_pct": -7.5
         }
       ],
       "short_zones": [
+        {
+          "precio": 62.7472,
+          "peso": 1720886.1273,
+          "apalancamientos": [
+            10,
+            12,
+            15,
+            20,
+            30
+          ],
+          "distancia_pct": 0.13
+        },
         {
           "precio": 65.5539,
           "peso": 273752.9401,
@@ -135,7 +144,7 @@
             12,
             15
           ],
-          "distancia_pct": 2.86
+          "distancia_pct": 4.61
         },
         {
           "precio": 66.5655,
@@ -144,43 +153,34 @@
             10,
             12
           ],
-          "distancia_pct": 4.45
+          "distancia_pct": 6.22
         },
         {
-          "precio": 67.796,
-          "peso": 324266.516,
+          "precio": 67.7136,
+          "peso": 208419.2678,
           "apalancamientos": [
             10,
             30
           ],
-          "distancia_pct": 6.38
+          "distancia_pct": 8.06
         },
         {
-          "precio": 69.1812,
-          "peso": 326510.4266,
+          "precio": 69.2435,
+          "peso": 210663.1784,
           "apalancamientos": [
             20,
             30
           ],
-          "distancia_pct": 8.55
-        },
-        {
-          "precio": 70.3336,
-          "peso": 326510.4266,
-          "apalancamientos": [
-            15,
-            20
-          ],
-          "distancia_pct": 10.36
+          "distancia_pct": 10.5
         }
       ]
     },
     "DOGEUSDT": {
-      "precio_actual": 0.05707,
+      "precio_actual": 0.05643,
       "long_zones": [
         {
-          "precio": 0.054947,
-          "peso": 1466881315.672635,
+          "precio": 0.055013,
+          "peso": 1208431335.973411,
           "apalancamientos": [
             10,
             12,
@@ -188,17 +188,16 @@
             20,
             30
           ],
-          "distancia_pct": -3.72
+          "distancia_pct": -2.51
         },
         {
-          "precio": 0.052273,
-          "peso": 307195099.689361,
+          "precio": 0.052278,
+          "peso": 242582604.764555,
           "apalancamientos": [
-            10,
             12,
             30
           ],
-          "distancia_pct": -8.41
+          "distancia_pct": -7.36
         },
         {
           "precio": 0.051366,
@@ -207,7 +206,7 @@
             10,
             20
           ],
-          "distancia_pct": -9.99
+          "distancia_pct": -8.97
         },
         {
           "precio": 0.050502,
@@ -216,7 +215,7 @@
             15,
             30
           ],
-          "distancia_pct": -11.51
+          "distancia_pct": -10.51
         },
         {
           "precio": 0.049616,
@@ -225,24 +224,35 @@
             12,
             20
           ],
-          "distancia_pct": -13.06
+          "distancia_pct": -12.08
         }
       ],
       "short_zones": [
         {
-          "precio": 0.058654,
-          "peso": 549777704.453916,
+          "precio": 0.056617,
+          "peso": 739967385.221326,
+          "apalancamientos": [
+            10,
+            12,
+            15,
+            20
+          ],
+          "distancia_pct": 0.33
+        },
+        {
+          "precio": 0.05856,
+          "peso": 485165209.52911,
           "apalancamientos": [
             10,
             12,
             20,
             30
           ],
-          "distancia_pct": 2.78
+          "distancia_pct": 3.77
         },
         {
-          "precio": 0.062174,
-          "peso": 1466881315.672635,
+          "precio": 0.062255,
+          "peso": 1208431335.973411,
           "apalancamientos": [
             10,
             12,
@@ -250,33 +260,15 @@
             20,
             30
           ],
-          "distancia_pct": 8.94
+          "distancia_pct": 10.32
         }
       ]
     },
     "PEPEUSDT": {
-      "precio_actual": 3.4826e-06,
+      "precio_actual": 3.3864e-06,
       "long_zones": [
         {
-          "precio": 3.462447e-06,
-          "peso": 1416279495602.0,
-          "apalancamientos": [
-            15,
-            20
-          ],
-          "distancia_pct": -0.58
-        },
-        {
-          "precio": 3.400691e-06,
-          "peso": 1416279495602.0,
-          "apalancamientos": [
-            12,
-            15
-          ],
-          "distancia_pct": -2.35
-        },
-        {
-          "precio": 3.32255e-06,
+          "precio": 3.322518e-06,
           "peso": 4480416442362.0,
           "apalancamientos": [
             10,
@@ -284,7 +276,7 @@
             20,
             30
           ],
-          "distancia_pct": -4.6
+          "distancia_pct": -1.89
         },
         {
           "precio": 3.152035e-06,
@@ -296,7 +288,7 @@
             20,
             30
           ],
-          "distancia_pct": -9.49
+          "distancia_pct": -6.92
         },
         {
           "precio": 2.993099e-06,
@@ -304,12 +296,20 @@
           "apalancamientos": [
             10
           ],
-          "distancia_pct": -14.06
+          "distancia_pct": -11.61
         }
       ],
       "short_zones": [
         {
-          "precio": 3.570093e-06,
+          "precio": 3.399896e-06,
+          "peso": 1271800544232.0,
+          "apalancamientos": [
+            30
+          ],
+          "distancia_pct": 0.4
+        },
+        {
+          "precio": 3.569978e-06,
           "peso": 11227126056210.0,
           "apalancamientos": [
             10,
@@ -318,17 +318,17 @@
             20,
             30
           ],
-          "distancia_pct": 2.51
+          "distancia_pct": 5.42
         },
         {
-          "precio": 3.726552e-06,
+          "precio": 3.725596e-06,
           "peso": 2209224312446.0,
           "apalancamientos": [
             10,
             12,
             30
           ],
-          "distancia_pct": 7.0
+          "distancia_pct": 10.02
         },
         {
           "precio": 3.78825e-06,
@@ -338,7 +338,7 @@
             20,
             30
           ],
-          "distancia_pct": 8.78
+          "distancia_pct": 11.87
         },
         {
           "precio": 3.857107e-06,
@@ -347,16 +347,7 @@
             15,
             20
           ],
-          "distancia_pct": 10.75
-        },
-        {
-          "precio": 3.920174e-06,
-          "peso": 1416279495602.0,
-          "apalancamientos": [
-            12,
-            15
-          ],
-          "distancia_pct": 12.56
+          "distancia_pct": 13.9
         }
       ]
     }
