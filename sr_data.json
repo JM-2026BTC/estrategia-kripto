@@ -1,10 +1,10 @@
 {
-  "last_update": "2026-11-28T22:41:28.587974+00:00",
+  "last_update": "2026-11-29T03:33:10.310445+00:00",
   "data": {
     "BTCUSDT": {
       "1h": {
-        "precio_actual": 59372.2,
-        "atr": 296.861,
+        "precio_actual": 59292.7,
+        "atr": 296.4635,
         "resistencias": [
           {
             "precio": 61650.65,
@@ -47,11 +47,11 @@
             "close_inside": 0
           },
           {
-            "precio": 65490.05,
-            "toques": 2,
-            "score": 86.13,
-            "texto": "Muy fuerte",
-            "emoji": "\ud83d\udd34",
+            "precio": 65444.9,
+            "toques": 1,
+            "score": 66.13,
+            "texto": "Media",
+            "emoji": "\ud83d\udfe1",
             "breaks": 1,
             "dwell": 0,
             "close_inside": 0
@@ -111,9 +111,19 @@
         ]
       },
       "4h": {
-        "precio_actual": 59369.7,
-        "atr": 847.1929,
+        "precio_actual": 59292.7,
+        "atr": 832.6214,
         "resistencias": [
+          {
+            "precio": 78866.5,
+            "toques": 1,
+            "score": 60.31,
+            "texto": "Muy fuerte",
+            "emoji": "\ud83d\udd34",
+            "breaks": 3,
+            "dwell": 0,
+            "close_inside": 2
+          },
           {
             "precio": 81200.0,
             "toques": 1,
@@ -143,16 +153,6 @@
             "breaks": 4,
             "dwell": 2,
             "close_inside": 6
-          },
-          {
-            "precio": 84361.6,
-            "toques": 1,
-            "score": 90.64,
-            "texto": "Muy fuerte",
-            "emoji": "\ud83d\udd34",
-            "breaks": 2,
-            "dwell": 0,
-            "close_inside": 4
           },
           {
             "precio": 84899.6,
@@ -199,38 +199,38 @@
         ]
       },
       "1d": {
-        "precio_actual": 59369.7,
-        "atr": 3120.6857,
+        "precio_actual": 59292.7,
+        "atr": 2846.8571,
         "resistencias": [
           {
             "precio": 65098.3,
             "toques": 2,
-            "score": 4.39,
+            "score": 10.39,
             "texto": "D\u00e9bil",
             "emoji": "\ud83d\udfe2",
             "breaks": 7,
-            "dwell": 21,
-            "close_inside": 36
+            "dwell": 18,
+            "close_inside": 33
           },
           {
             "precio": 67127.5,
             "toques": 2,
-            "score": 66.18,
+            "score": 67.18,
             "texto": "Muy fuerte",
             "emoji": "\ud83d\udd34",
             "breaks": 4,
             "dwell": 0,
-            "close_inside": 5
+            "close_inside": 4
           },
           {
             "precio": 82563.5,
             "toques": 2,
-            "score": 24.24,
+            "score": 29.24,
             "texto": "D\u00e9bil",
             "emoji": "\ud83d\udfe2",
-            "breaks": 9,
+            "breaks": 8,
             "dwell": 4,
-            "close_inside": 29
+            "close_inside": 26
           },
           {
             "precio": 84899.6,
@@ -245,23 +245,23 @@
           {
             "precio": 87318.65,
             "toques": 2,
-            "score": 79.62,
+            "score": 80.62,
             "texto": "Muy fuerte",
             "emoji": "\ud83d\udd34",
             "breaks": 2,
             "dwell": 0,
-            "close_inside": 4
+            "close_inside": 3
           }
         ],
         "soportes": [
           {
             "precio": 58460.3,
             "toques": 2,
-            "score": 71.99,
+            "score": 70.99,
             "texto": "Muy fuerte",
             "emoji": "\ud83d\udd34",
             "breaks": 6,
-            "dwell": 0,
+            "dwell": 1,
             "close_inside": 7
           },
           {
@@ -277,7 +277,7 @@
         ]
       },
       "1w": {
-        "precio_actual": 59369.7,
+        "precio_actual": 59292.7,
         "atr": 6801.4571,
         "resistencias": [
           {
@@ -387,8 +387,8 @@
     },
     "HYPEUSDT": {
       "1h": {
-        "precio_actual": 62.779,
-        "atr": 0.6318,
+        "precio_actual": 62.425,
+        "atr": 0.5213,
         "resistencias": [
           {
             "precio": 64.775,
@@ -404,8 +404,8 @@
             "precio": 66.698,
             "toques": 2,
             "score": 92.37,
-            "texto": "Muy fuerte",
-            "emoji": "\ud83d\udd34",
+            "texto": "Media",
+            "emoji": "\ud83d\udfe1",
             "breaks": 1,
             "dwell": 0,
             "close_inside": 0
@@ -421,22 +421,22 @@
             "close_inside": 0
           },
           {
-            "precio": 69.9085,
-            "toques": 2,
-            "score": 120.03,
+            "precio": 69.766,
+            "toques": 1,
+            "score": 71.68,
+            "texto": "Media",
+            "emoji": "\ud83d\udfe1",
+            "breaks": 1,
+            "dwell": 0,
+            "close_inside": 0
+          },
+          {
+            "precio": 70.213,
+            "toques": 3,
+            "score": 153.06,
             "texto": "Muy fuerte",
             "emoji": "\ud83d\udd34",
             "breaks": 2,
-            "dwell": 0,
-            "close_inside": 1
-          },
-          {
-            "precio": 70.294,
-            "toques": 2,
-            "score": 103.71,
-            "texto": "Muy fuerte",
-            "emoji": "\ud83d\udd34",
-            "breaks": 1,
             "dwell": 0,
             "close_inside": 1
           }
@@ -445,53 +445,37 @@
           {
             "precio": 62.111,
             "toques": 1,
-            "score": 9.39,
+            "score": 17.39,
             "texto": "D\u00e9bil",
             "emoji": "\ud83d\udfe2",
-            "breaks": 9,
-            "dwell": 1,
-            "close_inside": 11
+            "breaks": 7,
+            "dwell": 0,
+            "close_inside": 8
           },
           {
             "precio": 61.483,
             "toques": 1,
-            "score": 20.83,
+            "score": 24.83,
             "texto": "D\u00e9bil",
             "emoji": "\ud83d\udfe2",
             "breaks": 9,
-            "dwell": 2,
-            "close_inside": 12
+            "dwell": 1,
+            "close_inside": 9
           },
           {
             "precio": 59.543,
             "toques": 2,
-            "score": 145.23,
+            "score": 149.23,
             "texto": "Muy fuerte",
             "emoji": "\ud83d\udd34",
-            "breaks": 5,
+            "breaks": 4,
             "dwell": 0,
-            "close_inside": 3
+            "close_inside": 1
           },
           {
-            "precio": 55.9835,
-            "toques": 2,
-            "score": 138.79,
-            "texto": "Muy fuerte",
-            "emoji": "\ud83d\udd34",
-            "breaks": 1,
-            "dwell": 0,
-            "close_inside": 0
-          }
-        ]
-      },
-      "4h": {
-        "precio_actual": 62.762,
-        "atr": 1.8499,
-        "resistencias": [
-          {
-            "precio": 70.0165,
-            "toques": 2,
-            "score": 138.85,
+            "precio": 56.135,
+            "toques": 1,
+            "score": 95.68,
             "texto": "Media",
             "emoji": "\ud83d\udfe1",
             "breaks": 1,
@@ -499,9 +483,35 @@
             "close_inside": 0
           },
           {
-            "precio": 74.8415,
+            "precio": 55.832,
+            "toques": 1,
+            "score": 41.11,
+            "texto": "D\u00e9bil",
+            "emoji": "\ud83d\udfe2",
+            "breaks": 1,
+            "dwell": 0,
+            "close_inside": 0
+          }
+        ]
+      },
+      "4h": {
+        "precio_actual": 62.425,
+        "atr": 1.7235,
+        "resistencias": [
+          {
+            "precio": 70.0165,
             "toques": 2,
-            "score": 108.99,
+            "score": 138.85,
+            "texto": "Muy fuerte",
+            "emoji": "\ud83d\udd34",
+            "breaks": 1,
+            "dwell": 0,
+            "close_inside": 0
+          },
+          {
+            "precio": 75.301,
+            "toques": 1,
+            "score": 62.27,
             "texto": "Media",
             "emoji": "\ud83d\udfe1",
             "breaks": 1,
@@ -511,22 +521,22 @@
           {
             "precio": 82.5865,
             "toques": 2,
-            "score": 65.95,
-            "texto": "D\u00e9bil",
-            "emoji": "\ud83d\udfe2",
-            "breaks": 9,
+            "score": 68.95,
+            "texto": "Media",
+            "emoji": "\ud83d\udfe1",
+            "breaks": 8,
             "dwell": 0,
-            "close_inside": 9
+            "close_inside": 8
           },
           {
             "precio": 88.6647,
             "toques": 3,
-            "score": 199.85,
+            "score": 122.88,
             "texto": "Muy fuerte",
             "emoji": "\ud83d\udd34",
             "breaks": 7,
             "dwell": 1,
-            "close_inside": 10
+            "close_inside": 9
           },
           {
             "precio": 97.088,
@@ -563,48 +573,48 @@
         ]
       },
       "1d": {
-        "precio_actual": 62.779,
-        "atr": 5.2847,
+        "precio_actual": 62.425,
+        "atr": 4.8531,
         "resistencias": [
           {
             "precio": 73.0,
             "toques": 1,
-            "score": 27.39,
+            "score": 29.39,
             "texto": "D\u00e9bil",
             "emoji": "\ud83d\udfe2",
             "breaks": 3,
-            "dwell": 2,
-            "close_inside": 8
+            "dwell": 1,
+            "close_inside": 7
           },
           {
             "precio": 76.3765,
             "toques": 2,
-            "score": 48.9,
+            "score": 54.9,
             "texto": "D\u00e9bil",
             "emoji": "\ud83d\udfe2",
-            "breaks": 10,
-            "dwell": 4,
-            "close_inside": 19
+            "breaks": 9,
+            "dwell": 2,
+            "close_inside": 17
           },
           {
             "precio": 89.659,
             "toques": 1,
-            "score": 8.37,
+            "score": 15.37,
             "texto": "D\u00e9bil",
             "emoji": "\ud83d\udfe2",
-            "breaks": 8,
-            "dwell": 3,
-            "close_inside": 16
+            "breaks": 6,
+            "dwell": 2,
+            "close_inside": 14
           },
           {
             "precio": 96.7993,
             "toques": 3,
-            "score": 144.09,
+            "score": 147.09,
             "texto": "Muy fuerte",
             "emoji": "\ud83d\udd34",
-            "breaks": 2,
+            "breaks": 1,
             "dwell": 0,
-            "close_inside": 1
+            "close_inside": 0
           }
         ],
         "soportes": [
@@ -621,47 +631,47 @@
           {
             "precio": 51.8965,
             "toques": 2,
-            "score": 76.59,
+            "score": 79.59,
             "texto": "Media",
             "emoji": "\ud83d\udfe1",
-            "breaks": 6,
+            "breaks": 5,
             "dwell": 2,
-            "close_inside": 9
+            "close_inside": 8
           },
           {
             "precio": 38.599,
             "toques": 3,
-            "score": 169.9,
+            "score": 175.9,
             "texto": "Muy fuerte",
             "emoji": "\ud83d\udd34",
-            "breaks": 4,
-            "dwell": 4,
-            "close_inside": 9
+            "breaks": 3,
+            "dwell": 3,
+            "close_inside": 6
           },
           {
             "precio": 34.471,
             "toques": 1,
-            "score": 33.7,
+            "score": 34.7,
             "texto": "D\u00e9bil",
             "emoji": "\ud83d\udfe2",
             "breaks": 1,
-            "dwell": 4,
+            "dwell": 3,
             "close_inside": 5
           },
           {
             "precio": 25.625,
             "toques": 1,
-            "score": 55.29,
+            "score": 54.29,
             "texto": "D\u00e9bil",
             "emoji": "\ud83d\udfe2",
-            "breaks": 1,
+            "breaks": 2,
             "dwell": 1,
-            "close_inside": 4
+            "close_inside": 3
           }
         ]
       },
       "1w": {
-        "precio_actual": 62.762,
+        "precio_actual": 62.425,
         "atr": 13.0293,
         "resistencias": [
           {
@@ -711,7 +721,7 @@
     },
     "DOGEUSDT": {
       "1h": {
-        "precio_actual": 0.05672,
+        "precio_actual": 0.05633,
         "atr": 0.0003,
         "resistencias": [
           {
@@ -769,12 +779,12 @@
           {
             "precio": 0.056257,
             "toques": 3,
-            "score": 137.11,
+            "score": 133.11,
             "texto": "Muy fuerte",
             "emoji": "\ud83d\udd34",
-            "breaks": 4,
+            "breaks": 5,
             "dwell": 0,
-            "close_inside": 3
+            "close_inside": 5
           },
           {
             "precio": 0.05582,
@@ -790,8 +800,8 @@
             "precio": 0.054385,
             "toques": 2,
             "score": 93.92,
-            "texto": "Media",
-            "emoji": "\ud83d\udfe1",
+            "texto": "Muy fuerte",
+            "emoji": "\ud83d\udd34",
             "breaks": 4,
             "dwell": 0,
             "close_inside": 1
@@ -819,7 +829,7 @@
         ]
       },
       "4h": {
-        "precio_actual": 0.05672,
+        "precio_actual": 0.05633,
         "atr": 0.001,
         "resistencias": [
           {
@@ -831,6 +841,16 @@
             "breaks": 1,
             "dwell": 0,
             "close_inside": 1
+          },
+          {
+            "precio": 0.07635,
+            "toques": 1,
+            "score": 51.2,
+            "texto": "Media",
+            "emoji": "\ud83d\udfe1",
+            "breaks": 5,
+            "dwell": 0,
+            "close_inside": 3
           },
           {
             "precio": 0.07837,
@@ -861,16 +881,6 @@
             "breaks": 1,
             "dwell": 0,
             "close_inside": 0
-          },
-          {
-            "precio": 0.08813,
-            "toques": 1,
-            "score": 98.03,
-            "texto": "Muy fuerte",
-            "emoji": "\ud83d\udd34",
-            "breaks": 1,
-            "dwell": 0,
-            "close_inside": 1
           }
         ],
         "soportes": [
@@ -907,38 +917,38 @@
         ]
       },
       "1d": {
-        "precio_actual": 0.05672,
-        "atr": 0.0033,
+        "precio_actual": 0.05633,
+        "atr": 0.003,
         "resistencias": [
           {
             "precio": 0.07359,
             "toques": 2,
-            "score": 72.08,
+            "score": 73.08,
             "texto": "Media",
             "emoji": "\ud83d\udfe1",
             "breaks": 5,
             "dwell": 0,
-            "close_inside": 5
+            "close_inside": 4
           },
           {
             "precio": 0.09511,
             "toques": 1,
-            "score": 20.67,
+            "score": 24.67,
             "texto": "D\u00e9bil",
             "emoji": "\ud83d\udfe2",
-            "breaks": 7,
-            "dwell": 1,
-            "close_inside": 9
+            "breaks": 6,
+            "dwell": 0,
+            "close_inside": 8
           },
           {
             "precio": 0.101545,
             "toques": 2,
-            "score": 77.7,
+            "score": 76.7,
             "texto": "Media",
             "emoji": "\ud83d\udfe1",
-            "breaks": 6,
+            "breaks": 7,
             "dwell": 0,
-            "close_inside": 11
+            "close_inside": 10
           },
           {
             "precio": 0.105543,
@@ -953,7 +963,7 @@
           {
             "precio": 0.11776,
             "toques": 3,
-            "score": 142.15,
+            "score": 119.35,
             "texto": "Muy fuerte",
             "emoji": "\ud83d\udd34",
             "breaks": 1,
@@ -975,7 +985,7 @@
         ]
       },
       "1w": {
-        "precio_actual": 0.05672,
+        "precio_actual": 0.05632,
         "atr": 0.012,
         "resistencias": [
           {
@@ -1045,7 +1055,7 @@
     },
     "PEPEUSDT": {
       "1h": {
-        "precio_actual": 3.3741e-06,
+        "precio_actual": 3.3522e-06,
         "atr": 0.0,
         "resistencias": [
           {
@@ -1061,12 +1071,12 @@
           {
             "precio": 3.61575e-06,
             "toques": 4,
-            "score": 147.61,
+            "score": 150.61,
             "texto": "Muy fuerte",
             "emoji": "\ud83d\udd34",
             "breaks": 8,
-            "dwell": 16,
-            "close_inside": 30
+            "dwell": 15,
+            "close_inside": 28
           },
           {
             "precio": 3.78235e-06,
@@ -1091,7 +1101,7 @@
           {
             "precio": 4.01465e-06,
             "toques": 2,
-            "score": 100.19,
+            "score": 75.28,
             "texto": "Media",
             "emoji": "\ud83d\udfe1",
             "breaks": 2,
@@ -1101,21 +1111,11 @@
         ],
         "soportes": [
           {
-            "precio": 3.363267e-06,
-            "toques": 9,
-            "score": 279.24,
-            "texto": "Muy fuerte",
-            "emoji": "\ud83d\udd34",
-            "breaks": 15,
-            "dwell": 65,
-            "close_inside": 96
-          },
-          {
             "precio": 3.20765e-06,
             "toques": 2,
             "score": 103.04,
-            "texto": "D\u00e9bil",
-            "emoji": "\ud83d\udfe2",
+            "texto": "Muy fuerte",
+            "emoji": "\ud83d\udd34",
             "breaks": 2,
             "dwell": 0,
             "close_inside": 1
@@ -1123,9 +1123,19 @@
         ]
       },
       "4h": {
-        "precio_actual": 3.3741e-06,
+        "precio_actual": 3.3522e-06,
         "atr": 0.0,
         "resistencias": [
+          {
+            "precio": 3.6669e-06,
+            "toques": 1,
+            "score": 37.77,
+            "texto": "D\u00e9bil",
+            "emoji": "\ud83d\udfe2",
+            "breaks": 1,
+            "dwell": 1,
+            "close_inside": 1
+          },
           {
             "precio": 3.7638e-06,
             "toques": 1,
@@ -1145,16 +1155,6 @@
             "breaks": 2,
             "dwell": 0,
             "close_inside": 2
-          },
-          {
-            "precio": 4.2985e-06,
-            "toques": 2,
-            "score": 110.95,
-            "texto": "Muy fuerte",
-            "emoji": "\ud83d\udd34",
-            "breaks": 8,
-            "dwell": 6,
-            "close_inside": 19
           },
           {
             "precio": 5.3142e-06,
@@ -1181,12 +1181,12 @@
           {
             "precio": 3.3102e-06,
             "toques": 1,
-            "score": 47.38,
+            "score": 46.38,
             "texto": "Media",
             "emoji": "\ud83d\udfe1",
             "breaks": 3,
             "dwell": 1,
-            "close_inside": 6
+            "close_inside": 7
           },
           {
             "precio": 3.20765e-06,
@@ -1201,28 +1201,28 @@
         ]
       },
       "1d": {
-        "precio_actual": 3.3742e-06,
+        "precio_actual": 3.3522e-06,
         "atr": 0.0,
         "resistencias": [
           {
             "precio": 4.13e-06,
             "toques": 2,
-            "score": 31.13,
+            "score": 37.13,
             "texto": "D\u00e9bil",
             "emoji": "\ud83d\udfe2",
             "breaks": 14,
-            "dwell": 6,
-            "close_inside": 29
+            "dwell": 2,
+            "close_inside": 27
           },
           {
             "precio": 4.531667e-06,
             "toques": 3,
-            "score": 128.22,
+            "score": 129.22,
             "texto": "Muy fuerte",
             "emoji": "\ud83d\udd34",
             "breaks": 11,
             "dwell": 0,
-            "close_inside": 16
+            "close_inside": 15
           },
           {
             "precio": 4.752e-06,
@@ -1257,34 +1257,24 @@
         ],
         "soportes": [
           {
-            "precio": 3.36e-06,
-            "toques": 1,
-            "score": -0.99,
-            "texto": "D\u00e9bil",
-            "emoji": "\ud83d\udfe2",
-            "breaks": 4,
-            "dwell": 7,
-            "close_inside": 19
-          },
-          {
             "precio": 3.164525e-06,
             "toques": 4,
-            "score": 118.61,
+            "score": 120.61,
             "texto": "Media",
             "emoji": "\ud83d\udfe1",
             "breaks": 6,
             "dwell": 2,
-            "close_inside": 13
+            "close_inside": 11
           },
           {
             "precio": 2.564333e-06,
             "toques": 3,
-            "score": 251.37,
+            "score": 255.37,
             "texto": "Muy fuerte",
             "emoji": "\ud83d\udd34",
-            "breaks": 7,
-            "dwell": 7,
-            "close_inside": 16
+            "breaks": 6,
+            "dwell": 6,
+            "close_inside": 15
           },
           {
             "precio": 2.23e-06,
@@ -1299,7 +1289,7 @@
         ]
       },
       "1w": {
-        "precio_actual": 3.3741e-06,
+        "precio_actual": 3.3522e-06,
         "atr": 0.0,
         "resistencias": [
           {
