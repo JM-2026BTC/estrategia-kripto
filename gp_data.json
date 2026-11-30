@@ -1,8 +1,19 @@
 {
-  "last_update": "2026-11-30T03:12:18.335576+00:00",
+  "last_update": "2026-11-30T14:59:30.057665+00:00",
   "data": {
     "BTCUSDT": {
       "1h": {
+        "tipo": "alcista",
+        "accion": "SOPORTE",
+        "swing_low": 58772.8,
+        "swing_high": 60652.9,
+        "nivel_05": 59712.85,
+        "nivel_0618": 59934.7,
+        "zona_desde": 59712.85,
+        "zona_hasta": 59934.7,
+        "precio_sugerido": 59823.78
+      },
+      "4h": {
         "tipo": "alcista",
         "accion": "SOPORTE",
         "swing_low": 58240.2,
@@ -12,17 +23,6 @@
         "zona_desde": 59619.7,
         "zona_hasta": 59945.26,
         "precio_sugerido": 59782.48
-      },
-      "4h": {
-        "tipo": "bajista",
-        "accion": "RESISTENCIA",
-        "swing_low": 58787.9,
-        "swing_high": 62234.3,
-        "nivel_05": 60511.1,
-        "nivel_0618": 60104.42,
-        "zona_desde": 60104.42,
-        "zona_hasta": 60511.1,
-        "precio_sugerido": 60307.76
       },
       "1d": {
         "tipo": "bajista",
@@ -51,24 +51,24 @@
       "1h": {
         "tipo": "alcista",
         "accion": "SOPORTE",
-        "swing_low": 60.947,
-        "swing_high": 66.76,
-        "nivel_05": 63.8535,
-        "nivel_0618": 64.5394,
-        "zona_desde": 63.8535,
-        "zona_hasta": 64.5394,
-        "precio_sugerido": 64.1965
+        "swing_low": 63.195,
+        "swing_high": 67.8,
+        "nivel_05": 65.4975,
+        "nivel_0618": 66.0409,
+        "zona_desde": 65.4975,
+        "zona_hasta": 66.0409,
+        "precio_sugerido": 65.7692
       },
       "4h": {
-        "tipo": "alcista",
-        "accion": "SOPORTE",
-        "swing_low": 56.135,
+        "tipo": "bajista",
+        "accion": "RESISTENCIA",
+        "swing_low": 60.947,
         "swing_high": 66.795,
-        "nivel_05": 61.465,
-        "nivel_0618": 62.7229,
-        "zona_desde": 61.465,
-        "zona_hasta": 62.7229,
-        "precio_sugerido": 62.0939
+        "nivel_05": 63.871,
+        "nivel_0618": 63.1809,
+        "zona_desde": 63.1809,
+        "zona_hasta": 63.871,
+        "precio_sugerido": 63.526
       },
       "1d": {
         "tipo": "bajista",
@@ -95,6 +95,17 @@
     },
     "DOGEUSDT": {
       "1h": {
+        "tipo": "bajista",
+        "accion": "RESISTENCIA",
+        "swing_low": 0.05617,
+        "swing_high": 0.0587,
+        "nivel_05": 0.057435,
+        "nivel_0618": 0.057136,
+        "zona_desde": 0.057136,
+        "zona_hasta": 0.057435,
+        "precio_sugerido": 0.057286
+      },
+      "4h": {
         "tipo": "alcista",
         "accion": "SOPORTE",
         "swing_low": 0.05533,
@@ -104,17 +115,6 @@
         "zona_desde": 0.057015,
         "zona_hasta": 0.057413,
         "precio_sugerido": 0.057214
-      },
-      "4h": {
-        "tipo": "alcista",
-        "accion": "SOPORTE",
-        "swing_low": 0.05219,
-        "swing_high": 0.05911,
-        "nivel_05": 0.05565,
-        "nivel_0618": 0.056467,
-        "zona_desde": 0.05565,
-        "zona_hasta": 0.056467,
-        "precio_sugerido": 0.056058
       },
       "1d": {
         "tipo": "alcista",
@@ -143,13 +143,13 @@
       "1h": {
         "tipo": "alcista",
         "accion": "SOPORTE",
-        "swing_low": 3.2553e-06,
-        "swing_high": 3.5502e-06,
-        "nivel_05": 3.40275e-06,
-        "nivel_0618": 3.437548e-06,
-        "zona_desde": 3.40275e-06,
-        "zona_hasta": 3.437548e-06,
-        "precio_sugerido": 3.420149e-06
+        "swing_low": 3.3834e-06,
+        "swing_high": 3.5873e-06,
+        "nivel_05": 3.48535e-06,
+        "nivel_0618": 3.50941e-06,
+        "zona_desde": 3.48535e-06,
+        "zona_hasta": 3.50941e-06,
+        "precio_sugerido": 3.49738e-06
       },
       "4h": {
         "tipo": "bajista",
