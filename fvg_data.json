@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-21T04:37:36.616615+00:00",
+  "last_update": "2026-12-21T12:43:13.786773+00:00",
   "data": {
     "BTCUSDT": {
       "1h": [
@@ -8,51 +8,50 @@
           "desde": 44356.9,
           "hasta": 44681.0,
           "mitigado": false,
-          "timestamp": 38
+          "timestamp": 30
         },
         {
           "tipo": "bajista",
           "desde": 46723.4,
           "hasta": 46826.9,
           "mitigado": false,
-          "timestamp": 92
+          "timestamp": 84
         },
         {
           "tipo": "bajista",
           "desde": 46504.3,
           "hasta": 46590.8,
           "mitigado": false,
-          "timestamp": 93
+          "timestamp": 85
+        },
+        {
+          "tipo": "bajista",
+          "desde": 45475.9,
+          "hasta": 45812.5,
+          "mitigado": false,
+          "timestamp": 96
         }
       ],
       "4h": [
         {
-          "tipo": "alcista",
-          "desde": 44915.6,
-          "hasta": 45050.1,
+          "tipo": "bajista",
+          "desde": 45176.1,
+          "hasta": 45387.1,
           "mitigado": false,
-          "timestamp": 84
+          "timestamp": 99
         }
       ],
       "1d": []
     },
     "HYPEUSDT": {
-      "1h": [
-        {
-          "tipo": "alcista",
-          "desde": 66.948,
-          "hasta": 67.093,
-          "mitigado": false,
-          "timestamp": 98
-        }
-      ],
+      "1h": [],
       "4h": [
         {
           "tipo": "alcista",
           "desde": 63.898,
           "hasta": 64.752,
           "mitigado": false,
-          "timestamp": 84
+          "timestamp": 82
         }
       ],
       "1d": []
@@ -64,79 +63,72 @@
           "desde": 0.04588,
           "hasta": 0.04611,
           "mitigado": false,
-          "timestamp": 38
+          "timestamp": 30
         },
         {
           "tipo": "alcista",
           "desde": 0.04726,
           "hasta": 0.0474,
           "mitigado": false,
-          "timestamp": 42
+          "timestamp": 34
         },
         {
           "tipo": "alcista",
           "desde": 0.0476,
           "hasta": 0.04774,
           "mitigado": false,
-          "timestamp": 45
+          "timestamp": 37
         },
         {
           "tipo": "bajista",
           "desde": 0.04951,
           "hasta": 0.04997,
           "mitigado": false,
-          "timestamp": 86
+          "timestamp": 78
         },
         {
           "tipo": "bajista",
           "desde": 0.0493,
           "hasta": 0.04951,
           "mitigado": false,
-          "timestamp": 92
+          "timestamp": 84
         },
         {
           "tipo": "bajista",
           "desde": 0.049,
           "hasta": 0.04926,
           "mitigado": false,
-          "timestamp": 93
+          "timestamp": 85
+        },
+        {
+          "tipo": "bajista",
+          "desde": 0.04828,
+          "hasta": 0.0485,
+          "mitigado": false,
+          "timestamp": 96
         }
       ],
       "4h": [
-        {
-          "tipo": "bajista",
-          "desde": 0.04718,
-          "hasta": 0.05372,
-          "mitigado": false,
-          "timestamp": 2
-        },
         {
           "tipo": "alcista",
           "desde": 0.04623,
           "hasta": 0.04655,
           "mitigado": false,
-          "timestamp": 84
+          "timestamp": 82
         },
         {
           "tipo": "alcista",
           "desde": 0.04692,
           "hasta": 0.04734,
           "mitigado": false,
-          "timestamp": 85
-        },
-        {
-          "tipo": "alcista",
-          "desde": 0.04778,
-          "hasta": 0.04792,
-          "mitigado": false,
-          "timestamp": 86
+          "timestamp": 83
         },
         {
           "tipo": "bajista",
           "desde": 0.04887,
           "hasta": 0.04915,
           "mitigado": false,
-          "timestamp": 98
+          "timestamp": 96
         }
       ],
       "1d": [
@@ -163,40 +155,61 @@
           "desde": 3.8161e-06,
           "hasta": 3.845e-06,
           "mitigado": false,
-          "timestamp": 45
+          "timestamp": 37
         },
         {
           "tipo": "alcista",
           "desde": 3.8983e-06,
           "hasta": 3.9538e-06,
           "mitigado": false,
-          "timestamp": 47
+          "timestamp": 39
         },
         {
           "tipo": "bajista",
           "desde": 4.0291e-06,
           "hasta": 4.053e-06,
           "mitigado": false,
-          "timestamp": 93
+          "timestamp": 85
+        },
+        {
+          "tipo": "bajista",
+          "desde": 3.9747e-06,
+          "hasta": 3.9999e-06,
+          "mitigado": false,
+          "timestamp": 96
+        },
+        {
+          "tipo": "bajista",
+          "desde": 3.9264e-06,
+          "hasta": 3.9543e-06,
+          "mitigado": false,
+          "timestamp": 99
         }
       ],
       "4h": [
         {
           "tipo": "alcista",
+          "desde": 3.6436e-06,
+          "hasta": 3.7366e-06,
+          "mitigado": false,
+          "timestamp": 73
+        },
+        {
+          "tipo": "alcista",
           "desde": 3.8429e-06,
           "hasta": 3.9538e-06,
           "mitigado": false,
-          "timestamp": 86
+          "timestamp": 84
+        },
+        {
+          "tipo": "bajista",
+          "desde": 3.9264e-06,
+          "hasta": 3.9846e-06,
+          "mitigado": false,
+          "timestamp": 99
         }
       ],
       "1d": [
-        {
-          "tipo": "bajista",
-          "desde": 4.6232e-06,
-          "hasta": 5.097e-06,
-          "mitigado": false,
-          "timestamp": 260
-        },
         {
           "tipo": "bajista",
           "desde": 4.0727e-06,
@@ -224,13 +237,6 @@
           "hasta": 3.717e-06,
           "mitigado": false,
           "timestamp": 296
-        },
-        {
-          "tipo": "alcista",
-          "desde": 3.936e-06,
-          "hasta": 3.9538e-06,
-          "mitigado": false,
-          "timestamp": 297
         }
       ]
     }
