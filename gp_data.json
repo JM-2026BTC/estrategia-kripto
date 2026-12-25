@@ -1,17 +1,17 @@
 {
-  "last_update": "2026-12-25T13:16:53.717112+00:00",
+  "last_update": "2026-12-25T19:37:51.534047+00:00",
   "data": {
     "BTCUSDT": {
       "1h": {
-        "tipo": "bajista",
-        "accion": "RESISTENCIA",
+        "tipo": "alcista",
+        "accion": "SOPORTE",
         "swing_low": 48203.9,
-        "swing_high": 49974.9,
-        "nivel_05": 49089.4,
-        "nivel_0618": 48880.42,
-        "zona_desde": 48880.42,
-        "zona_hasta": 49089.4,
-        "precio_sugerido": 48984.91
+        "swing_high": 50710.4,
+        "nivel_05": 49457.15,
+        "nivel_0618": 49752.92,
+        "zona_desde": 49457.15,
+        "zona_hasta": 49752.92,
+        "precio_sugerido": 49605.03
       },
       "4h": {
         "tipo": "alcista",
@@ -95,6 +95,17 @@
     },
     "DOGEUSDT": {
       "1h": {
+        "tipo": "alcista",
+        "accion": "SOPORTE",
+        "swing_low": 0.04909,
+        "swing_high": 0.05139,
+        "nivel_05": 0.05024,
+        "nivel_0618": 0.050511,
+        "zona_desde": 0.05024,
+        "zona_hasta": 0.050511,
+        "precio_sugerido": 0.050376
+      },
+      "4h": {
         "tipo": "bajista",
         "accion": "RESISTENCIA",
         "swing_low": 0.04909,
@@ -104,17 +115,6 @@
         "zona_desde": 0.050037,
         "zona_hasta": 0.05033,
         "precio_sugerido": 0.050184
-      },
-      "4h": {
-        "tipo": "alcista",
-        "accion": "SOPORTE",
-        "swing_low": 0.04667,
-        "swing_high": 0.0526,
-        "nivel_05": 0.049635,
-        "nivel_0618": 0.050335,
-        "zona_desde": 0.049635,
-        "zona_hasta": 0.050335,
-        "precio_sugerido": 0.049985
       },
       "1d": {
         "tipo": "bajista",
@@ -141,15 +141,15 @@
     },
     "PEPEUSDT": {
       "1h": {
-        "tipo": "bajista",
-        "accion": "RESISTENCIA",
+        "tipo": "alcista",
+        "accion": "SOPORTE",
         "swing_low": 3.8446e-06,
-        "swing_high": 3.9853e-06,
-        "nivel_05": 3.91495e-06,
-        "nivel_0618": 3.898347e-06,
-        "zona_desde": 3.898347e-06,
-        "zona_hasta": 3.91495e-06,
-        "precio_sugerido": 3.906649e-06
+        "swing_high": 4.0749e-06,
+        "nivel_05": 3.95975e-06,
+        "nivel_0618": 3.986925e-06,
+        "zona_desde": 3.95975e-06,
+        "zona_hasta": 3.986925e-06,
+        "precio_sugerido": 3.973338e-06
       },
       "4h": {
         "tipo": "bajista",
