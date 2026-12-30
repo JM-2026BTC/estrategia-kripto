@@ -1,39 +1,39 @@
 {
-  "last_update": "2026-12-29T18:36:58.365351+00:00",
+  "last_update": "2026-12-30T00:13:50.808912+00:00",
   "data": {
     "BTCUSDT": {
       "1h": {
+        "tipo": "bajista",
+        "accion": "RESISTENCIA",
+        "swing_low": 47739.2,
+        "swing_high": 49318.7,
+        "nivel_05": 48528.95,
+        "nivel_0618": 48342.57,
+        "zona_desde": 48342.57,
+        "zona_hasta": 48528.95,
+        "precio_sugerido": 48435.76
+      },
+      "4h": {
         "tipo": "alcista",
         "accion": "SOPORTE",
         "swing_low": 47680.0,
-        "swing_high": 48957.3,
-        "nivel_05": 48318.65,
-        "nivel_0618": 48469.37,
-        "zona_desde": 48318.65,
-        "zona_hasta": 48469.37,
-        "precio_sugerido": 48394.01
-      },
-      "4h": {
-        "tipo": "bajista",
-        "accion": "RESISTENCIA",
-        "swing_low": 47680.0,
-        "swing_high": 50436.0,
-        "nivel_05": 49058.0,
-        "nivel_0618": 48732.79,
-        "zona_desde": 48732.79,
-        "zona_hasta": 49058.0,
-        "precio_sugerido": 48895.4
+        "swing_high": 49318.7,
+        "nivel_05": 48499.35,
+        "nivel_0618": 48692.72,
+        "zona_desde": 48499.35,
+        "zona_hasta": 48692.72,
+        "precio_sugerido": 48596.03
       },
       "1d": {
-        "tipo": "bajista",
-        "accion": "RESISTENCIA",
-        "swing_low": 55134.0,
-        "swing_high": 81200.0,
-        "nivel_05": 68167.0,
-        "nivel_0618": 65091.21,
-        "zona_desde": 65091.21,
-        "zona_hasta": 68167.0,
-        "precio_sugerido": 66629.11
+        "tipo": "alcista",
+        "accion": "SOPORTE",
+        "swing_low": 42511.6,
+        "swing_high": 50710.4,
+        "nivel_05": 46611.0,
+        "nivel_0618": 47578.46,
+        "zona_desde": 46611.0,
+        "zona_hasta": 47578.46,
+        "precio_sugerido": 47094.73
       },
       "1w": {
         "tipo": "alcista",
@@ -51,35 +51,35 @@
       "1h": {
         "tipo": "bajista",
         "accion": "RESISTENCIA",
-        "swing_low": 67.176,
-        "swing_high": 69.504,
-        "nivel_05": 68.34,
-        "nivel_0618": 68.0653,
-        "zona_desde": 68.0653,
-        "zona_hasta": 68.34,
-        "precio_sugerido": 68.2026
+        "swing_low": 63.562,
+        "swing_high": 68.521,
+        "nivel_05": 66.0415,
+        "nivel_0618": 65.4563,
+        "zona_desde": 65.4563,
+        "zona_hasta": 66.0415,
+        "precio_sugerido": 65.7489
       },
       "4h": {
-        "tipo": "bajista",
-        "accion": "RESISTENCIA",
+        "tipo": "alcista",
+        "accion": "SOPORTE",
         "swing_low": 67.222,
-        "swing_high": 70.692,
-        "nivel_05": 68.957,
-        "nivel_0618": 68.5475,
-        "zona_desde": 68.5475,
-        "zona_hasta": 68.957,
-        "precio_sugerido": 68.7523
+        "swing_high": 69.504,
+        "nivel_05": 68.363,
+        "nivel_0618": 68.6323,
+        "zona_desde": 68.363,
+        "zona_hasta": 68.6323,
+        "precio_sugerido": 68.4976
       },
       "1d": {
-        "tipo": "bajista",
-        "accion": "RESISTENCIA",
+        "tipo": "alcista",
+        "accion": "SOPORTE",
         "swing_low": 54.553,
-        "swing_high": 72.2,
-        "nivel_05": 63.3765,
-        "nivel_0618": 61.2942,
-        "zona_desde": 61.2942,
-        "zona_hasta": 63.3765,
-        "precio_sugerido": 62.3353
+        "swing_high": 71.0,
+        "nivel_05": 62.7765,
+        "nivel_0618": 64.7172,
+        "zona_desde": 62.7765,
+        "zona_hasta": 64.7172,
+        "precio_sugerido": 63.7469
       },
       "1w": {
         "tipo": "alcista",
@@ -95,26 +95,26 @@
     },
     "DOGEUSDT": {
       "1h": {
-        "tipo": "alcista",
-        "accion": "SOPORTE",
-        "swing_low": 0.04682,
-        "swing_high": 0.0479,
-        "nivel_05": 0.04736,
-        "nivel_0618": 0.047487,
-        "zona_desde": 0.04736,
-        "zona_hasta": 0.047487,
-        "precio_sugerido": 0.047424
-      },
-      "4h": {
         "tipo": "bajista",
         "accion": "RESISTENCIA",
+        "swing_low": 0.04572,
+        "swing_high": 0.0479,
+        "nivel_05": 0.04681,
+        "nivel_0618": 0.046553,
+        "zona_desde": 0.046553,
+        "zona_hasta": 0.04681,
+        "precio_sugerido": 0.046681
+      },
+      "4h": {
+        "tipo": "alcista",
+        "accion": "SOPORTE",
         "swing_low": 0.0467,
-        "swing_high": 0.0493,
-        "nivel_05": 0.048,
-        "nivel_0618": 0.047693,
-        "zona_desde": 0.047693,
-        "zona_hasta": 0.048,
-        "precio_sugerido": 0.047847
+        "swing_high": 0.0479,
+        "nivel_05": 0.0473,
+        "nivel_0618": 0.047442,
+        "zona_desde": 0.0473,
+        "zona_hasta": 0.047442,
+        "precio_sugerido": 0.047371
       },
       "1d": {
         "tipo": "alcista",
@@ -143,13 +143,13 @@
       "1h": {
         "tipo": "bajista",
         "accion": "RESISTENCIA",
-        "swing_low": 3.7218e-06,
-        "swing_high": 3.8e-06,
-        "nivel_05": 3.7609e-06,
-        "nivel_0618": 3.751672e-06,
-        "zona_desde": 3.751672e-06,
-        "zona_hasta": 3.7609e-06,
-        "precio_sugerido": 3.756286e-06
+        "swing_low": 3.6983e-06,
+        "swing_high": 3.7901e-06,
+        "nivel_05": 3.7442e-06,
+        "nivel_0618": 3.733368e-06,
+        "zona_desde": 3.733368e-06,
+        "zona_hasta": 3.7442e-06,
+        "precio_sugerido": 3.738784e-06
       },
       "4h": {
         "tipo": "bajista",
